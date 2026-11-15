@@ -19,3 +19,9 @@ Refuser les titres vides.
 3. Cliquer sur Run Python File en haut à droite.
 4. Utiliser le menu affiché dans le terminal.
 5. Saisir le numéro de l'option souhaitée et valider avec Entrée.
+## Structure du programme##
+Le programme est organisé en plusieurs fonctions :
+- ajouter_tache() : permet d'ajouter une nouvelle tâche.
+- afficher_taches() : permet d'afficher la liste des tâches.
+- rechercher_tache() : permet de rechercher une tâche par mot-clé.
+Le menu principal permet à l'utilisateur de choisir l'opération souhaitée.
